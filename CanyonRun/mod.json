@@ -1,0 +1,13 @@
+{
+  "id": "canyonrun",
+  "name": "Canyon Run",
+  "version": "1.0.0",
+  "author": "dufsao189",
+  "description": "A race map made with Half Grip MapKit: a 2.5 km walled road through a rust-red desert in an ash storm, climbing to 36 m on pillars, with banked bends, boulder fields and a spinning tower. Its own script spins the tower. Needs MapKit 1.0.1 or newer.",
+  "icon": "icon.png",
+  "requires": [
+    "mapkit"
+  ],
+  "gameVersion": "0.419",
+  "tools": "1.0.6"
+}
